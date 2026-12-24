@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AlpsLand Privacy Policy</title>
+<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#222}h1{color:#4b2e83}</style></head>
+<body><h1>AlpsLand Privacy Policy</h1>
+<p>Last updated: 24 December 2026</p>
+<p>AlpsLand is currently a preview game. Game progress, settings, hero, equipment, points and similar game data are saved on your own device in your browser storage. We do not operate a player account database for this preview.</p>
+<p>If you sign in with Pi, AlpsLand requests only your Pi username. We do not ask for your Pi password, passphrase, private key or wallet seed, and you should never share them with anyone.</p>
+<p>Preview points have no monetary value. AlpsLand does not currently take real Pi payments and does not promise earnings, prizes or financial returns.</p>
+<p>Clearing your browser or device storage may delete your saved game progress. Future versions may change how data is stored; this policy will be updated before any material change takes effect.</p>
+<p>For questions about this policy, please contact the AlpsLand team through the app listing or the official AlpsLand app page.</p>
+</body></html>
